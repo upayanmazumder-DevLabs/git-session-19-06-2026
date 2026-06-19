@@ -1,0 +1,22 @@
+body {
+  background-color: rgba(9, 15, 110, 0.164);
+}
+
+button {
+  background-color: green;
+  color: white;
+}
+
+.vehicle {
+  width: 100px;
+  height: 50px;
+  margin: 10px;
+}
+
+#car {
+  background-color: red;
+}
+
+#bus {
+  background-color: blue;
+}
